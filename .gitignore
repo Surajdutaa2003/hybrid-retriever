@@ -1,0 +1,51 @@
+### Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+ENV/
+.env/
+
+# Packaging / build outputs
+build/
+dist/
+*.egg-info/
+*.egg
+wheels/
+
+# Test / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+coverage.xml
+
+# Linters / type checkers
+.mypy_cache/
+.ruff_cache/
+.pytype/
+.dmypy.json
+
+# Runtime / logs
+*.log
+
+# Databases
+*.sqlite3
+*.db
+
+### IDE / Editors
+.idea/
+.vscode/
+*.iml
+*.sublime-project
+*.sublime-workspace
+
+### OS
+Thumbs.db
+*.swp
+*.swo
+.DS_Store
+
