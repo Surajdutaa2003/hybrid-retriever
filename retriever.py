@@ -1,3 +1,4 @@
+
 """
 Hybrid Retriever with BM25 + FAISS Vector Search + RRF Fusion
 
@@ -169,7 +170,7 @@ class HybridRetriever:
         rerank_scores = self.reranker.predict(pairs)
 
         reranked = sorted(
-            zip([doc_id for doc_id, _ in candidates], rerank_scores),
+            zip([doc_id for doc_id, _ in candidates], [float(s) for s in rerank_scores]),
             key=lambda x: x[1],
             reverse=True,
         )
